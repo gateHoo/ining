@@ -1,0 +1,7 @@
+name = "ining"
+main = "worker.js"
+compatibility_date = "2026-12-19"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "42a3ad89a7da494481008a3059ce3e5f"
