@@ -90,15 +90,13 @@ export default {
       const res = await fetch('/api/messages');
       const list = await res.json();
       document.getElementById('list').innerHTML = list
-        .map(m => \`
-          <li style="margin:10px 0; border-bottom:1px solid #ddd; padding-bottom:6px; display:flex; justify-content:space-between; align-items:center;">
-            <div>
-              <div>\${escapeHtml(m.text)}</div>
-              <small style="color:#888;">\${escapeHtml(m.time || '')}</small>
-            </div>
-            <button onclick="deleteMsg('\${m.time}')" style="padding:2px 8px; color:red;">删除</button>
-          </li>
-        \`)
+        .map(m => '<li style="margin:10px 0; border-bottom:1px solid #ddd; padding-bottom:6px; display:flex; justify-content:space-between; align-items:center;">'
+          + '<div>'
+          + '<div>' + escapeHtml(m.text) + '</div>'
+          + '<small style="color:#888;">' + escapeHtml(m.time || '') + '</small>'
+          + '</div>'
+          + '<button onclick="deleteMsg(\'' + m.time + '\')" style="padding:2px 8px; color:red;">删除</button>'
+          + '</li>')
         .join('');
     }
 
