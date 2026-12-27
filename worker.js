@@ -107,8 +107,8 @@ const HTML = `<!DOCTYPE html>
 <body style="text-align: center; background-color: #f5f5f5;">
   <h1>欢迎来到我的主页</h1>
   <h1>欢迎来到123123</h1>
-  < img src="/cat.png" style="width: 90%; max-width: 500px; margin-top: 20px;">
-  < img src="/cat2.png" style="width: 90%; max-width: 500px; margin-top: 20px;">
+  <img src="/cat.png" style="width: 90%; max-width: 500px; margin-top: 20px;">
+  <img src="/cat2.png" style="width: 90%; max-width: 500px; margin-top: 20px;">
 
   <div style="margin-top: 20px;">
     <p>访问次数: <span id="visits">加载中...</span></p >
